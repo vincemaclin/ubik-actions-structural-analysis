@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "name": "Structural Analysis",
+  "description": "Reads a mass budget matrix + safety factor, outputs a force budget matrix + max stress",
+  "dockerfile": "Dockerfile",
+  "inputs": [
+    { "parameter": "mass_budget", "type": "matrix", "description": "Mass budget matrix", "required": true },
+    { "parameter": "safety_factor", "type": "number", "description": "Safety factor multiplier", "required": true }
+  ],
+  "outputs": [
+    { "parameter": "force_budget", "type": "matrix", "description": "Computed force budget" },
+    { "parameter": "max_stress", "type": "number", "description": "Maximum stress value" }
+  ]
+}
